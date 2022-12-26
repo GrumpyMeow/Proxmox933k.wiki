@@ -1,3 +1,5 @@
+On this page there are many LXC templates made available: [https://uk.lxd.images.canonical.com/](https://uk.lxd.images.canonical.com/)
+
 1. Open in browser: [https://uk.lxd.images.canonical.com/images/](https://uk.lxd.images.canonical.com/images/)
 1. Navigate to the distro/version you want to use
 1. Copy the link of the `rootfs.tar.xz` file
